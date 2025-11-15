@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="calc-box">
+    <div class="top-panel">
+      <div id="calc-history" class="log-panel"></div>
+      <div id="screen" class="output">0</div>
+    </div>
+
+    <div class="keypad">
+      <button class="key" data-key="C">AC</button>
+      <button class="key" data-key="/">÷</button>
+      <button class="key" data-key="*">×</button>
+      <button class="key" data-key="Backspace">⌫</button>
+
+      <button class="key" data-key="7">7</button>
+      <button class="key" data-key="8">8</button>
+      <button class="key" data-key="9">9</button>
+      <button class="key" data-key="-">−</button>
+
+      <button class="key" data-key="4">4</button>
+      <button class="key" data-key="5">5</button>
+      <button class="key" data-key="6">6</button>
+      <button class="key" data-key="+">+</button>
+
+      <button class="key" data-key="1">1</button>
+      <button class="key" data-key="2">2</button>
+      <button class="key" data-key="3">3</button>
+      <button class="key equal-btn" data-key="=">=</button>
+
+      <button class="key wide" data-key="0">0</button>
+      <button class="key" data-key=".">.</button>
+
+      <button id="mode-switch">🌗 Theme</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

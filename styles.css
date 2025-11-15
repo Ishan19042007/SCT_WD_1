@@ -1,0 +1,138 @@
+/* Base styles */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #eaf4fc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Calculator container */
+.calc-box {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  width: 340px;
+}
+
+/* Top display and history */
+.log-panel {
+  background: #f6f8fa;
+  color: #666;
+  font-size: 13px;
+  padding: 8px;
+  border-radius: 6px;
+  max-height: 90px;
+  overflow-y: auto;
+  margin-bottom: 12px;
+}
+
+.output {
+  background: #fefefe;
+  color: #2d2d2d;
+  font-size: 34px;
+  padding: 18px;
+  text-align: right;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  border: 1px solid #ddd;
+  overflow-x: auto;
+}
+
+/* Keypad grid */
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* Buttons */
+.key {
+  background: #4a90e2;
+  color: #fff;
+  font-size: 20px;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.3s ease;
+}
+
+.key:hover {
+  background: #357abd;
+  transform: translateY(-2px);
+}
+
+/* Special buttons */
+.equal-btn {
+  background: #ff7043;
+  font-weight: bold;
+}
+
+.equal-btn:hover {
+  background: #e85c2c;
+}
+
+.wide {
+  grid-column: span 2;
+}
+
+#mode-switch {
+  grid-column: span 2;
+  padding: 12px;
+  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #9c27b0;
+  color: #fff;
+  transition: background 0.3s ease;
+}
+
+#mode-switch:hover {
+  background: #7b1fa2;
+}
+
+/* Dark mode */
+body.dark-mode {
+  background: #101820;
+}
+
+body.dark-mode .calc-box {
+  background: #1b2838;
+}
+
+body.dark-mode .output,
+body.dark-mode .log-panel {
+  background: #22303f;
+  color: #e0e0e0;
+  border: none;
+}
+
+body.dark-mode .key {
+  background: #2d3e50;
+  color: #fff;
+}
+
+body.dark-mode .key:hover {
+  background: #4a90e2;
+}
+
+body.dark-mode .equal-btn {
+  background: #ff5722;
+}
+
+body.dark-mode .equal-btn:hover {
+  background: #e64a19;
+}
+
+body.dark-mode #mode-switch {
+  background: #673ab7;
+}
+
+body.dark-mode #mode-switch:hover {
+  background: #512da8;
+}
